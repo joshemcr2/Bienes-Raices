@@ -1,27 +1,7 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bienes Raices</title>
-    <link rel="stylesheet" href="build/css/app.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="contenedor contenido-header">
-        <div class="barra">
-          <a href="/"
-            ><img src="build/img/logo.svg" alt="logotipo de bienes raices"
-          /></a>
-          <nav class="navegacion">
-            <a href="nosotros.html">Nosotros</a>
-            <a href="anuncios.html">Anuncios</a>
-            <a href="blog.html">Blog</a>
-            <a href="contacto.html">Contacto</a>
-          </nav>
-        </div>
-      </div>
-    </header>
+<?php
+require 'includes/funciones.php';
+incluirTemplate('header'); ?>
+
     <main class="contenedor seccion contenido-centrado">
       <h1>Casa en Venta Frente el Bosque</h1>
       <picture>
@@ -33,11 +13,17 @@
         <p class="precio">300.000$</p>
         <ul class="iconos-caracteristicas">
           <li>
-            <img src="build/img/icono_wc.svg" alt="icono wc" loading="lazy" />
+            <img
+              class="icono"
+              src="build/img/icono_wc.svg"
+              alt="icono wc"
+              loading="lazy"
+            />
             <p>3</p>
           </li>
           <li>
             <img
+              class="icono"
               src="build/img/icono_estacionamiento.svg"
               alt="icono estacionamiento"
               loading="lazy"
@@ -46,6 +32,7 @@
           </li>
           <li>
             <img
+              class="icono"
               src="build/img/icono_dormitorio.svg"
               alt="icono dormitorio"
               loading="lazy"
@@ -67,17 +54,5 @@
         </p>
       </div>
     </main>
-    <footer class="footer seccion">
-      <div class="contenedor contenedor-footer">
-        <nav class="navegacion">
-          <a href="nosotros.html">Nosotros</a>
-          <a href="anuncios.html">Anuncios</a>
-          <a href="blog.html">Blog</a>
-          <a href="contacto.html">Contacto</a>
-        </nav>
-      </div>
-      <p class="copyright">Todos los derechos reservador 2026</p>
-    </footer>
-    <script src="build/js/bundle.min.js"></script>
-  </body>
-</html>
+<?php
+incluirTemplate('footer') ?>
